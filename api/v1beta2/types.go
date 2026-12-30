@@ -25,7 +25,7 @@ var (
 	SubscriptionStatusClosed    = SubscriptionStatus("closed")
 )
 
-// PowerStatus represents that the VPS is powerd on or not
+// PowerStatus represents whether the VPS is powered on or not
 type PowerStatus string
 
 var (
@@ -120,7 +120,7 @@ type StickySessions struct {
 	CookieName string `json:"cookie_name,omitempty"`
 }
 
-// ForwardingRule represent a single forwarding rule
+// ForwardingRule represents a single forwarding rule
 type ForwardingRule struct {
 	RuleID           string `json:"id,omitempty"`
 	FrontendProtocol string `json:"frontend_protocol,omitempty"`
