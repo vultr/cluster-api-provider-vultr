@@ -98,7 +98,7 @@ spec:
                         type: array
                       forwarding_rules:
                         items:
-                          description: ForwardingRule represent a single forwarding
+                          description: ForwardingRule represents a single forwarding
                             rule
                           properties:
                             backend_port:

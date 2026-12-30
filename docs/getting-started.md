@@ -12,7 +12,7 @@
    - If you want to use a VM, install [Minikube][Minikube] version 0.30.0 or greater. You'll also need to install the [Minikube driver][Minikube Driver]. For Linux, we recommend `kvm2`. For MacOS, we recommend `VirtualBox`.
    - If you want to use a container you'll need to install [Kind][kind].
    - If you want to use an existing Kubernetes cluster you'll need to prepare a kubeconfig for the cluster you intend to use.
-- Install [vultr-cli][https://github.com/vultr/vultr-cli] (optional)
+- Install [vultr-cli](https://github.com/vultr/vultr-cli) (optional)
 
 ## Setup Environment
 
@@ -212,7 +212,7 @@ capvultr-quickstart-md-0-b54j9-nvv2c      Ready    <none>          8m17s   v1.28
 
 ```
 
-On the Mangement Cluster you should see the following:
+On the Management Cluster you should see the following:
 
 ```
 k get cluster-api     

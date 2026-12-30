@@ -50,7 +50,7 @@ type MachineScopeParams struct {
 	VultrCluster *infrav1.VultrCluster
 }
 
-// MachineScope defines a scope defined around a machine and its cluster.
+// MachineScope defines a scope around a machine and its cluster.
 type MachineScope struct {
 	logr.Logger
 	client      client.Client
@@ -202,22 +202,22 @@ func (m *MachineScope) SetInstanceStatus(v infrav1.SubscriptionStatus) {
 	m.VultrMachine.Status.SubscriptionStatus = &v
 }
 
-// GetInstanceStatus returns the VultrMachine instance status from the status.
+// GetInstancePowerStatus returns the VultrMachine instance power status from the status.
 func (m *MachineScope) GetInstancePowerStatus() *infrav1.PowerStatus {
 	return m.VultrMachine.Status.PowerStatus
 }
 
-// SetInstanceStatus sets the VultrMachine Instance.
+// SetInstancePowerStatus sets the VultrMachine instance power status.
 func (m *MachineScope) SetInstancePowerStatus(v infrav1.PowerStatus) {
 	m.VultrMachine.Status.PowerStatus = &v
 }
 
-// GetInstanceStatus returns the VultrMachine instance server state status .
+// GetInstanceServerState returns the VultrMachine instance server state.
 func (m *MachineScope) GetInstanceServerState() *infrav1.ServerState {
 	return m.VultrMachine.Status.ServerState
 }
 
-// GetInstanceStatus returns the VultrMachine instance server state status .
+// SetInstanceServerState sets the VultrMachine instance server state.
 func (m *MachineScope) SetInstanceServerState(v infrav1.ServerState) {
 	m.VultrMachine.Status.ServerState = &v
 }
